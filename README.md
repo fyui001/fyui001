@@ -1,6 +1,8 @@
-[![trophy](https://github-profile-trophy-kannan.vercel.app/?username=fyui001)](https://github.com/ryo-ma/github-profile-trophy)
-
-[![](https://raw.githubusercontent.com/fyui001/fyui001/master/profile-summary-card-output/nord_bright/0-profile-details.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
-[![](https://raw.githubusercontent.com/fyui001/fyui001/master/profile-summary-card-output/nord_bright/1-repos-per-language.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
-[![](https://raw.githubusercontent.com/fyui001/fyui001/master/profile-summary-card-output/nord_bright/2-most-commit-language.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
-![](https://raw.githubusercontent.com/fyui001/fyui001/master/profile-summary-card-output/nord_bright/3-stats.svg)
+<p>
+  <img src="metrics/calendar.svg" width="415" align="top" alt="草の立体カレンダー">
+  <img src="metrics/achievements.svg" width="415" align="top" alt="実績メダル">
+</p>
+<p>
+  <img src="metrics/languages.svg" width="415" align="top" alt="使用言語">
+  <img src="metrics/followup.svg" width="415" align="top" alt="Issue と PR">
+</p>
